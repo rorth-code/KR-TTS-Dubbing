@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0.1",
+  "release_date": "2026-12-26",
+  "download_url": "",
+  "changelog": [
+    "Initial release of KR TTS Dubbing Dev",
+    "Multi-AI 3D Router Hub with Cosmic Nebula backdrop",
+    "Whole-word Khmer 2-line karaoke subtitles (khmercut)",
+    "Smart pitch/gender smoothing & inline Speaker dropdown",
+    "AI Watch Video to Khmer Script & .srt/.txt Script Importer",
+    "In-app GitHub auto-update support"
+  ]
+}
