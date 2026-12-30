@@ -1,13 +1,14 @@
 {
-  "version": "1.0.0.1",
-  "release_date": "2026-12-26",
-  "download_url": "",
+  "version": "1.0.0.2",
+  "release_date": "2026-12-30",
+  "download_url": "https://github.com/rorth-code/KR-TTS-Dubbing/releases/download/v1.0.0.2/KR_TTS_Dubbing_Dev.exe",
   "changelog": [
-    "Initial release of KR TTS Dubbing Dev",
-    "Multi-AI 3D Router Hub with Cosmic Nebula backdrop",
-    "Whole-word Khmer 2-line karaoke subtitles (khmercut)",
-    "Smart pitch/gender smoothing & inline Speaker dropdown",
-    "AI Watch Video to Khmer Script & .srt/.txt Script Importer",
-    "In-app GitHub auto-update support"
+    "Portable Model Hub (ai_runtime) — ប៊ូតុង Install/Uninstall ដើរពិតៗក្នុង .exe ជ្រើសម៉ូដែលតាមកម្លាំងម៉ាស៊ីន",
+    "Lighter & faster .exe (~327 MB) — កាត់ទំហំតូចជាងពាក់កណ្តាល & build លឿនជាងមុន",
+    "VoxCPM2 Khmer TTS upgrade — កាត់ប្រយោគខ្មែរឆ្លាតវៃ, កាត់សំឡេងស្ងាត់, Voice Clone fix & Auto CPU fallback",
+    "Persistent API Keys & Settings — save API Key, License & Projects ជាប់ folder .exe មិនបាត់ពេលបិទបើក",
+    "Bundled faster-whisper & khmercut data — ដោះស្រាយ error silero_vad_v6.onnx ពេល STT ក្នុង .exe",
+    "Fixed unittest.mock crash & Model Hub thread lock — ការពារ crash ពេលបើក .exe និងចុច Install ច្រើនព្រមគ្នា",
+    "Taskbar Icon fix (Win32 WM_SETICON) — បង្ហាញ icon ស្វាយច្បាស់លើ Windows 11 taskbar"
   ]
 }
